@@ -22,14 +22,21 @@ systems**, and **Physical AI** through reproducible systems, measurements, and c
 - Research background: wireless communication, networking, sensing, security, and machine-learning-enabled networks.
 - Engineering background: high-precision measurement instruments, high-speed and high-power circuits, embedded systems, MCUs, FPGAs, DSPs, ARMs, sensors, lasers, and motor/mechanical control.
 
-## Featured Demo
+## Featured Demos
 
 **TScatter (NSDI 2021), live over the air.** A commodity ESP32 sends 54 Mb/s Wi-Fi.
 Our backscatter tag rotates the phase of every OFDM sample and carries up to
 10.62 Mb/s of its own data, which a USRP decodes in real time.
 **[Watch the 5-minute demo](https://xlstacklab.github.io/demo/tscatter/)** | [Code](https://github.com/xlstacklab/21NSDI_TScatter)
 
-<a href="https://xlstacklab.github.io/demo/tscatter/"><img src="https://xlstacklab.github.io/media/tscatter/teaser.gif" alt="TScatter live over-the-air demo" width="640"></a>
+<a href="https://xlstacklab.github.io/demo/tscatter/"><img src="https://xlstacklab.github.io/21NSDI_TScatter/media/demo_teaser.gif" alt="TScatter live over-the-air demo" width="640"></a>
+
+**VMscatter (NSDI 2020), live over the air.** Space-time coded backscatter for
+arbitrary MIMO configurations. In this 1 × 4 × 4 demo, the tag runs a space-time code
+on its four RF switches and four receive antennas decode 18 million bits with zero bit errors.
+**[Live Demo · 4:37](https://xlstacklab.github.io/demo/vmscatter/)** | [Code](https://github.com/xlstacklab/20NSDI_VMscatter)
+
+<a href="https://xlstacklab.github.io/demo/vmscatter/"><img src="https://xlstacklab.github.io/20NSDI_VMscatter/media/demo_teaser.gif" alt="VMscatter live over-the-air demo" width="640"></a>
 
 ## Research Code
 
@@ -43,7 +50,7 @@ Our backscatter tag rotates the phase of every OFDM sample and carries up to
 | **FTP** | INFOCOM 2024; millimeter-wave networking and beam training | [24InfoCom_FTP](https://github.com/xlstacklab/24InfoCom_FTP) |
 | **LightThief** | USENIX Security 2023; optical communication security and encoded-light backscatter | [23Security_LightThief](https://github.com/xlstacklab/23Security_LightThief) |
 | **TScatter** | NSDI 2021; WiFi OFDM backscatter, with an over-the-air hardware prototype | [21NSDI_TScatter](https://github.com/xlstacklab/21NSDI_TScatter) · [▶ Live demo](https://xlstacklab.github.io/demo/tscatter/) |
-| **VMscatter** | NSDI 2020; WiFi MIMO backscatter | [20NSDI_VMscatter](https://github.com/xlstacklab/20NSDI_VMscatter) |
+| **VMscatter** | NSDI 2020; WiFi MIMO backscatter for arbitrary MIMO configurations, with an over-the-air hardware prototype | [20NSDI_VMscatter](https://github.com/xlstacklab/20NSDI_VMscatter) · [▶ Live demo](https://xlstacklab.github.io/demo/vmscatter/) |
 
 ## Research Interests
 
